@@ -1,4 +1,4 @@
 [Autopush](http://autopush.readthedocs.org/en/latest/) is a server side hybrid implementation of the [WebPush](https://tools.ietf.org/wg/webpush/) and older [SimplePush](https://wiki.mozilla.org/WebAPI/SimplePush) protocols. Please note that it is designed to work on Amazon Web Services, and while it is possible to run it "stand-alone" some functions may not be possible. Autopush is responsible for holding connections for remote devices and routing incoming Push events to the correct, connected device, or storing the event for later pick-up by the device. 
 
-* [Bridging via GCM](GCMBridge)
+* [Bridging via GCM](https://github.com/mozilla-services/autopush/wiki/Bridging-Via-GCM)
 * Bridging via APNS
